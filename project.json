@@ -1,0 +1,21 @@
+{
+  "overview": "A professional corporate email login portal for SR Technology Solutions (SRTS), styled like enterprise mail portals. Features a TCS-inspired SRTS logo badge, Accenture-style clean layout, and a fully branded login form.",
+  "features": [
+    "SRTS branded logo badge with company name",
+    "Enterprise-style email login form",
+    "Password show/hide toggle",
+    "Remember me and forgot password options",
+    "Professional blue/teal gradient design",
+    "Cisco Packet Tracer simulation context indicator",
+    "Responsive centered layout"
+  ],
+  "category": "productivity",
+  "tags": [
+    "mail",
+    "login",
+    "corporate",
+    "branding",
+    "enterprise"
+  ],
+  "last_updated": "2026-04-15T10:17:16.647Z"
+}
